@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "assay"
+abstract: "Shared conformance test kit for the Qompass MCP fleet (publish=false; git dev-dependency)"
+authors:
+  - name: "Qompass AI"
+version: 0.2.0
+date-released: 2026-12-08
+repository-code: "https://github.com/Qompass/assay"
+license: Apache-2.0
